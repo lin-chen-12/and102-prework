@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">and102-prework</string>
+    <string name="lin_intro">Hello World My name is Lin and I love golden retrievers and android development</string>
+    <string name="say_hello_button">Say Hello</string>
+</resources>
